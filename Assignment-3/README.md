@@ -32,4 +32,10 @@ The dataset consists of:
 - Data visualization using Matplotlib
 
 
-## 📁 Project Structure
+### Challenges Faced
+
+One of the main challenges was working with multiple datasets and understanding how they were related to each other.
+
+Another challenge was cleaning and organising the data before performing the analysis to ensure meaningful results.
+
+Creating visualisations and interpreting the results helped me understand sales patterns and communicate useful insights from the bookstore data.
